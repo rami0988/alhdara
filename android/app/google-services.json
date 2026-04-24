@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "506780973221",
+    "project_id": "laravel-solar3",
+    "storage_bucket": "laravel-solar3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:506780973221:android:d5916f5d1f1a2e54a2354c",
+        "android_client_info": {
+          "package_name": "com.example.rami_test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA98TUI9RqzpX_6ePSWcIIhu4CimH5PXs0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:506780973221:android:bea5c4c4b542395aa2354c",
+        "android_client_info": {
+          "package_name": "com.example.worker2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA98TUI9RqzpX_6ePSWcIIhu4CimH5PXs0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
